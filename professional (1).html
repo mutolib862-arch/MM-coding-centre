@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" 92mmlink="width=device-width, initial-scale=1.0">
+<title>MM Coding Centre</title>
+  <p>
+    
+    <input type="text" id="user input"placeholder="🎵 Search..."/> <a href="https://trendybeatz.com">🩴 .Dounload music</a>
+    
+<style>
+body { font-family: Arial; margin:0; background:#a2b4f9; }
+
+/* Header */
+header { background:#0a66c2; color:white; padding:15px; text-align:center; }
+
+/* Nav */
+nav { background:#084c94; padding:10px; text-align:center; }
+nav a { color:white; margin:0 10px; text-decoration:none; }
+
+/* Content */
+.container { padding:20px; }
+.card { background:white; padding:20px; margin:15px 0; border-radius:10px; }
+
+/* Buttons & Inputs */
+button { padding:10px; background:#0a66c2; color:white; border:none; border-radius:5px; cursor:pointer; }
+input { width:100%; padding:10px; margin:8px 0; }
+
+/* Footer */
+footer { background:#0a66c2; color:white; text-align:center; padding:10px; margin-top:20px; }
+
+/* Chatbot */
+#chatbox {
+  width: 100%;
+  max-width: 400px;
+  margin: 20px auto;{{
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+  color:white;
+}
+
+#messages {
+  height: 250px;
+  overflow-y: auto;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.user { color: #38bdf8; }
+.bot { color: #22c55e; }
+
+.chat-input {
+  width: 70%;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MM Coding Centre</h1>
+  <p>Learn Coding • Build Websites • Grow Your Future</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#courses">Courses</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <a href="#login">Login</a>
+  <a href="https://youtube.com/@mmgh61891">YouTube</a>
+</nav>
+
+<div class="container">
+
+<!-- HOME -->
+<div id="home" class="card">
+  <h2>Welcome</h2>
+  <p>Welcome to MM Coding Centre. We teach HTML, CSS, JavaScript and more.</p>
+</div>
+
+<!-- COURSES -->
+<div id="courses" class="card">
+  <h2>Our Courses</h2>
+  <ul>
+    <li>HTML for Beginners</li>
+    <li>CSS Design & Animation</li>
+    <li>JavaScript Basics</li>
+  </ul>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="card">
+  <h2>About Us</h2>
+  <p>MM Coding Centre is dedicated to teaching young developers.</p>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="card">
+  <h2>Contact</h2>
+  <p>WhatsApp: 0247936392</p>
+  <p><a href="https://youtube.com/@mmgh61891"> YouTube Channel</a></p>
+  <p><a href="https://tiktok.com/@mmgh61891">TikTok</a></p>
+</div>
+  
+  
+    <img src="https://i.postimg.cc/8k3SWHwC/Screenshot-2026-05-30-130539.png"
+      width="580"
+      height="300">
+  
+    
+    
+    
+<!-- LOGIN -->
+<div id="login" class="card">
+  <h2>Student Login</h2>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+  <p id="message"></p>
+</div>
+
+  <h4><i>Ask anything about our centre by using MM codig AI</h4></i>
+  <style>
+    #chatbox {
+      width: 90%;
+      max-width: 400px;
+      margin: 30px auto;
+      background: #1e293b;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    #messages {
+      height: 300px;
+      overflow-y: auto;
+      text-align: left;
+      margin-bottom: 10px;
+    }
+
+    .user { color: #38bdf8; }
+    .bot { color: #22c55e; }
+
+    input {
+      width: 70%;
+      padding: 10px;
+    }
+
+    button {
+      padding: 10px;
+      background: #22c55e;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+
+
+
+<h2>🤖 MM Coding AI</h2>
+
+<div id="chatbox">
+  <div id="messages"></div>
+
+  <input type="text" id="userInput" placeholder="Type a message..." />
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<script>
+function sendMessage() {
+  let input = document.getElementById("userInput");
+  let message = input.value;
+
+  if (message === "") return;
+
+  let messages = document.getElementById("messages");
+
+  messages.innerHTML += "<p class='user'>You: " + message + "</p>";
+
+  let response = getBotResponse(message);
+  messages.innerHTML += "<p class='bot'>AI: " + response + "</p>";
+
+  input.value = "";
+  messages.scrollTop = messages.scrollHeight;
+}
+
+function getBotResponse(input) {
+  input = input.toLowerCase();
+
+  if (input.includes("hello") || input.includes("hi") || input.includes("hey")) {
+    return "Hello! Welcome to MM Coding Centre 👨‍💻 I'm glad to have you here: please how may I be of help?";
+  }
+  
+  if (input.includes("how are you") || input.includes("what's up")) {
+     return "I'm good and you hope you are fine too?";
+  }
+  
+  if (input.includes("i'm also good") || input.includes("i am also fine") ||input.includes("great")) {
+    return "i'm glad to here that:Please what's in your mind?.Do you want any details about mm coding centre about their courses,location and their price ";
+  }
+
+  if (input.includes("yes") || input.includes("yeah") || input.includes("sure")) {
+    return "As for the courses type(course) and if want to know where our location is write(location) and the price you just write (price) thank you!";
+  }
+  
+  if (input.includes("course") || input.includes("code language")) {
+    return "We teach HTML, CSS, JavaScript and Python.";
+  }
+
+  if (input.includes("price")) {
+    return "Our courses are affordable. Contact us for details.";
+  }
+
+  if (input.includes("location")) {
+    return "We are located at Prestea Heman• You can contact or whatsaApp as on :0247936392.";
+  }
+
+  return "Sorry, I don't understand. Try asking about our courses,As for the courses type(course) and if you want to know where we located write(location) and the price you just write (price) thank you!";
+  }
+
+</script>
+
+
+
+    
+    
+    
+
+<footer>
+  <p>© 2026 MM Coding Centre | Built by MM GH</p>
+</footer>
+  </blockquote>
